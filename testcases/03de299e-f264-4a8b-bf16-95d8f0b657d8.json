@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "inputs": [[2, 7, 11, 15], 9],
+    "expectedOutput": [0, 1],
+    "description": "Basic case: first two elements sum to target"
+  },
+  {
+    "id": "2", 
+    "inputs": [[3, 2, 4], 6],
+    "expectedOutput": [1, 2],
+    "description": "Target sum with elements not at start"
+  },
+  {
+    "id": "3",
+    "inputs": [[3, 3], 6],
+    "expectedOutput": [0, 1],
+    "description": "Duplicate elements that sum to target"
+  },
+  {
+    "id": "4",
+    "inputs": [[1, 2, 3, 4, 5], 9],
+    "expectedOutput": [3, 4],
+    "description": "Larger array with sum at end"
+  },
+  {
+    "id": "5",
+    "inputs": [[-1, -2, -3, -4, -5], -8],
+    "expectedOutput": [2, 4],
+    "description": "Negative numbers"
+  }
+]
